@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JpaBuddyIdeaProjectConfig">
+    <option name="reLastEntityCreationPackage" value="src/main/java/Entities" />
+    <option name="reverseEngineeringLastDbConnectionId" value="799675ca-e812-480d-a834-f2709aa43618" />
+  </component>
+  <component name="PersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="ViajesAPI" name="default" framework="JPA" ormUnit="ViajesAPI:default" defaultDataSourceId="799675ca-e812-480d-a834-f2709aa43618" />
+    </persistence-units>
+  </component>
+</project>
